@@ -4,15 +4,14 @@ public:
         int minp=INT_MAX;
         int maxp=0;
 
-        for(int pri:prices){
-            if(pri<minp){
-                minp=pri;
+        for(int i:prices){
+            if(i<minp){
+                minp=i;
             }
             else{
-                maxp=max(maxp,pri-minp);
+                maxp=max(maxp,i-minp);
             }
         }
         return maxp;
-
     }
 };
