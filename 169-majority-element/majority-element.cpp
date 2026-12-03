@@ -1,14 +1,14 @@
 class Solution {
 public:
     int majorityElement(vector<int>& nums) {
-        map<int,int> m;
+        map<int,int> mp;
         int n=nums.size()/2;
-        for(int i:nums) m[i]++;
-        for(auto i:m){
+
+        for(int i=0;i<nums.size();i++) mp[nums[i]]++;
+        for(auto i:mp){
             if(i.second>n)
             return i.first;
         }
-        return -1;
-
+        return 0;
     }
 };
